@@ -41,12 +41,14 @@
    enum yytokentype {
      EOL = 258,
      NUMBER = 259,
-     PLUS = 260,
-     MINUS = 261,
-     MULTIPLY = 262,
-     DIVISION = 263,
-     LEFTPAREN = 264,
-     RIGHTPAREN = 265
+     FRACTION = 260,
+     NAME = 261,
+     PLUS = 262,
+     MINUS = 263,
+     MULTIPLY = 264,
+     DIVISION = 265,
+     LEFTPAREN = 266,
+     RIGHTPAREN = 267
    };
 #endif
 
@@ -60,11 +62,13 @@ typedef union YYSTYPE
 #line 10 "bison.y"
 
     int num;
+    float frac;
+    char* text;
 
 
 
 /* Line 1676 of yacc.c  */
-#line 68 "bison.tab.h"
+#line 72 "bison.tab.h"
 } YYSTYPE;
 # define YYSTYPE_IS_TRIVIAL 1
 # define yystype YYSTYPE /* obsolescent; will be withdrawn */

@@ -8,6 +8,9 @@
 /* Rules Section */
 %%
 [0-9]+ { yylval.num=atoi(yytext); return NUMBER; } // convert string to int
+[0-9]*\.[0-9]+ { yylval.frac=atof(yytext); return FRACTION; }
+[a-zA-Z]+ {yylval.text=yytext; return NAME;}
+
 "+" { return PLUS; }
 "-" { return MINUS; }
 "*" { return MULTIPLY;}
