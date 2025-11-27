@@ -376,10 +376,11 @@ char *yytext;
 #line 3 "flex.l"
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 #include "bison.tab.h"
 
 /* Rules Section */
-#line 383 "lex.yy.c"
+#line 384 "lex.yy.c"
 
 /* Macros after this point can all be overridden by user definitions in
  * section 1.
@@ -530,9 +531,9 @@ YY_DECL
 	register char *yy_cp, *yy_bp;
 	register int yy_act;
 
-#line 9 "flex.l"
+#line 10 "flex.l"
 
-#line 536 "lex.yy.c"
+#line 537 "lex.yy.c"
 
 	if ( yy_init )
 		{
@@ -617,70 +618,70 @@ do_action:	/* This label is used only to access EOF actions. */
 
 case 1:
 YY_RULE_SETUP
-#line 10 "flex.l"
+#line 11 "flex.l"
 { yylval.num=atoi(yytext); return NUMBER; } // convert string to int
 	YY_BREAK
 case 2:
 YY_RULE_SETUP
-#line 11 "flex.l"
+#line 12 "flex.l"
 { yylval.frac=atof(yytext); return FRACTION; }
 	YY_BREAK
 case 3:
 YY_RULE_SETUP
-#line 12 "flex.l"
-{yylval.text=yytext; return NAME;}
+#line 13 "flex.l"
+{yylval.text=strdup(yytext); return NAME;}
 	YY_BREAK
 case 4:
 YY_RULE_SETUP
-#line 14 "flex.l"
+#line 15 "flex.l"
 { return PLUS; }
 	YY_BREAK
 case 5:
 YY_RULE_SETUP
-#line 15 "flex.l"
+#line 16 "flex.l"
 { return MINUS; }
 	YY_BREAK
 case 6:
 YY_RULE_SETUP
-#line 16 "flex.l"
+#line 17 "flex.l"
 { return MULTIPLY;}
 	YY_BREAK
 case 7:
 YY_RULE_SETUP
-#line 17 "flex.l"
+#line 18 "flex.l"
 { return DIVISION;}
 	YY_BREAK
 case 8:
 YY_RULE_SETUP
-#line 18 "flex.l"
+#line 19 "flex.l"
 {return LEFTPAREN;}
 	YY_BREAK
 case 9:
 YY_RULE_SETUP
-#line 19 "flex.l"
+#line 20 "flex.l"
 {return RIGHTPAREN;}
 	YY_BREAK
 case 10:
 YY_RULE_SETUP
-#line 21 "flex.l"
+#line 22 "flex.l"
 { return EOL; }
 	YY_BREAK
 case 11:
 YY_RULE_SETUP
-#line 22 "flex.l"
+#line 23 "flex.l"
 {}
 	YY_BREAK
 case 12:
 YY_RULE_SETUP
-#line 23 "flex.l"
+#line 24 "flex.l"
 { printf("Unknown character: %s\n", yytext);}
 	YY_BREAK
 case 13:
 YY_RULE_SETUP
-#line 25 "flex.l"
+#line 26 "flex.l"
 ECHO;
 	YY_BREAK
-#line 684 "lex.yy.c"
+#line 685 "lex.yy.c"
 case YY_STATE_EOF(INITIAL):
 	yyterminate();
 
@@ -1566,7 +1567,7 @@ int main()
 	return 0;
 	}
 #endif
-#line 25 "flex.l"
+#line 26 "flex.l"
 
 
 int yywrap(void) { return 1; }

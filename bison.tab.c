@@ -361,16 +361,16 @@ union yyalloc
 /* YYFINAL -- State number of the termination state.  */
 #define YYFINAL  2
 /* YYLAST -- Last index in YYTABLE.  */
-#define YYLAST   59
+#define YYLAST   58
 
 /* YYNTOKENS -- Number of terminals.  */
 #define YYNTOKENS  13
 /* YYNNTS -- Number of nonterminals.  */
 #define YYNNTS  8
 /* YYNRULES -- Number of rules.  */
-#define YYNRULES  35
+#define YYNRULES  34
 /* YYNRULES -- Number of states.  */
-#define YYNSTATES  49
+#define YYNSTATES  47
 
 /* YYTRANSLATE(YYLEX) -- Bison symbol number corresponding to YYLEX.  */
 #define YYUNDEFTOK  2
@@ -419,7 +419,7 @@ static const yytype_uint8 yyprhs[] =
        0,     0,     3,     4,     7,    10,    12,    15,    17,    19,
       22,    24,    28,    32,    36,    40,    42,    46,    50,    54,
       58,    62,    66,    70,    74,    78,    82,    86,    90,    92,
-      94,    98,   100,   104,   106,   110
+      94,    98,   100,   104,   106
 };
 
 /* YYRHS -- A `-1'-separated list of the rules' RHS.  */
@@ -435,17 +435,16 @@ static const yytype_int8 yyrhs[] =
       16,    10,    17,    -1,    17,     7,    16,    -1,    17,     8,
       16,    -1,    17,     9,    16,    -1,    17,    10,    16,    -1,
       19,    -1,     4,    -1,    11,    16,    12,    -1,     5,    -1,
-      11,    17,    12,    -1,     6,    -1,     6,     7,     6,    -1,
-      20,     7,     6,    -1
+      11,    17,    12,    -1,     6,    -1,     6,     7,     6,    -1
 };
 
 /* YYRLINE[YYN] -- source line where rule number YYN was defined.  */
 static const yytype_uint8 yyrline[] =
 {
-       0,    37,    37,    39,    43,    44,    45,    46,    47,    49,
-      51,    55,    56,    57,    58,    59,    62,    63,    64,    65,
-      66,    67,    68,    69,    70,    71,    72,    73,    74,    77,
-      78,    80,    81,    83,    84,    90
+       0,    37,    37,    39,    43,    44,    45,    46,    47,    48,
+      49,    53,    54,    55,    56,    57,    60,    61,    62,    63,
+      64,    65,    66,    67,    68,    69,    70,    71,    72,    75,
+      76,    78,    79,    81,    82
 };
 #endif
 
@@ -476,7 +475,7 @@ static const yytype_uint8 yyr1[] =
        0,    13,    14,    14,    15,    15,    15,    15,    15,    15,
       15,    16,    16,    16,    16,    16,    17,    17,    17,    17,
       17,    17,    17,    17,    17,    17,    17,    17,    17,    18,
-      18,    19,    19,    20,    20,    20
+      18,    19,    19,    20,    20
 };
 
 /* YYR2[YYN] -- Number of symbols composing right hand side of rule YYN.  */
@@ -485,7 +484,7 @@ static const yytype_uint8 yyr2[] =
        0,     2,     0,     2,     2,     1,     2,     1,     1,     2,
        1,     3,     3,     3,     3,     1,     3,     3,     3,     3,
        3,     3,     3,     3,     3,     3,     3,     3,     1,     1,
-       3,     1,     3,     1,     3,     3
+       3,     1,     3,     1,     3
 };
 
 /* YYDEFACT[STATE-NAME] -- Default rule to reduce with in state
@@ -495,9 +494,9 @@ static const yytype_uint8 yydefact[] =
 {
        2,     0,     1,    10,    29,    31,    33,     0,     3,     5,
        7,    15,    28,     8,     0,     0,     0,     4,     0,     0,
-       0,     0,     6,     0,     0,     0,     0,     9,     0,    34,
-      30,    32,    11,    20,    12,    21,    13,    22,    14,    23,
-      24,    16,    25,    17,    26,    18,    27,    19,    35
+       0,     0,     6,     0,     0,     0,     0,     9,    34,    30,
+      32,    11,    20,    12,    21,    13,    22,    14,    23,    24,
+      16,    25,    17,    26,    18,    27,    19
 };
 
 /* YYDEFGOTO[NTERM-NUM].  */
@@ -512,10 +511,10 @@ static const yytype_int8 yydefgoto[] =
 static const yytype_int8 yypact[] =
 {
       -8,    29,    -8,    -8,    -8,    -8,    -5,    -1,    -8,    -2,
-      34,    -8,    -8,    52,     9,    38,    44,    -8,    -1,    -1,
-      -1,    -1,    -8,    -1,    -1,    -1,    -1,    -8,    18,    -8,
-      -8,    -8,    21,    48,    21,    48,    26,    28,    -8,    -8,
-      21,    48,    21,    48,    26,    28,    -8,    -8,    -8
+      34,    -8,    -8,    12,    18,    38,    44,    -8,    -1,    -1,
+      -1,    -1,    -8,    -1,    -1,    -1,    -1,    -8,    -8,    -8,
+      -8,    21,    48,    21,    48,    26,    28,    -8,    -8,    21,
+      48,    21,    48,    26,    28,    -8,    -8
 };
 
 /* YYPGOTO[NTERM-NUM].  */
@@ -532,21 +531,21 @@ static const yytype_int8 yypgoto[] =
 static const yytype_uint8 yytable[] =
 {
       15,    17,    14,     4,     5,    18,    19,    20,    21,    16,
-       7,    32,    34,    36,    38,    29,    40,    42,    44,    46,
-      33,    35,    37,    39,    48,    41,    43,    45,    47,     2,
+       7,    31,    33,    35,    37,    27,    39,    41,    43,    45,
+      32,    34,    36,    38,    28,    40,    42,    44,    46,     2,
       20,    21,     3,     4,     5,     6,    21,    22,    26,     0,
        7,    23,    24,    25,    26,    18,    19,    20,    21,     0,
-      30,    23,    24,    25,    26,    27,    31,    25,    26,    28
+      29,    23,    24,    25,    26,     0,    30,    25,    26
 };
 
 static const yytype_int8 yycheck[] =
 {
        7,     3,     7,     4,     5,     7,     8,     9,    10,     7,
-      11,    18,    19,    20,    21,     6,    23,    24,    25,    26,
+      11,    18,    19,    20,    21,     3,    23,    24,    25,    26,
       18,    19,    20,    21,     6,    23,    24,    25,    26,     0,
        9,    10,     3,     4,     5,     6,    10,     3,    10,    -1,
       11,     7,     8,     9,    10,     7,     8,     9,    10,    -1,
-      12,     7,     8,     9,    10,     3,    12,     9,    10,     7
+      12,     7,     8,     9,    10,    -1,    12,     9,    10
 };
 
 /* YYSTOS[STATE-NUM] -- The (internal number of the) accessing
@@ -555,9 +554,9 @@ static const yytype_uint8 yystos[] =
 {
        0,    14,     0,     3,     4,     5,     6,    11,    15,    16,
       17,    18,    19,    20,     7,    16,    17,     3,     7,     8,
-       9,    10,     3,     7,     8,     9,    10,     3,     7,     6,
-      12,    12,    16,    17,    16,    17,    16,    17,    16,    17,
-      16,    17,    16,    17,    16,    17,    16,    17,     6
+       9,    10,     3,     7,     8,     9,    10,     3,     6,    12,
+      12,    16,    17,    16,    17,    16,    17,    16,    17,    16,
+      17,    16,    17,    16,    17,    16,    17
 };
 
 #define yyerrok		(yyerrstatus = 0)
@@ -1400,201 +1399,187 @@ yyreduce:
 
 /* Line 1455 of yacc.c  */
 #line 47 "bison.y"
-    {printf("%s \n", (yyvsp[(1) - (1)].text));
-    free((yyvsp[(1) - (1)].text));}
+    {printf("%s \n", (yyvsp[(1) - (1)].text));free((yyvsp[(1) - (1)].text));;}
     break;
 
   case 9:
 
 /* Line 1455 of yacc.c  */
-#line 49 "bison.y"
-    {printf ("%s \n", (yyvsp[(1) - (2)].text));
-    free((yyvsp[(1) - (2)].text));}
+#line 48 "bison.y"
+    {printf ("%s \n", (yyvsp[(1) - (2)].text));free((yyvsp[(1) - (2)].text));;}
     break;
 
   case 10:
 
 /* Line 1455 of yacc.c  */
-#line 51 "bison.y"
+#line 49 "bison.y"
     {;}
     break;
 
   case 11:
 
 /* Line 1455 of yacc.c  */
-#line 55 "bison.y"
+#line 53 "bison.y"
     { (yyval.num) = (yyvsp[(1) - (3)].num) + (yyvsp[(3) - (3)].num); ;}
     break;
 
   case 12:
 
 /* Line 1455 of yacc.c  */
-#line 56 "bison.y"
+#line 54 "bison.y"
     { (yyval.num) = (yyvsp[(1) - (3)].num) - (yyvsp[(3) - (3)].num); ;}
     break;
 
   case 13:
 
 /* Line 1455 of yacc.c  */
-#line 57 "bison.y"
+#line 55 "bison.y"
     { (yyval.num) = (yyvsp[(1) - (3)].num) * (yyvsp[(3) - (3)].num); ;}
     break;
 
   case 14:
 
 /* Line 1455 of yacc.c  */
-#line 58 "bison.y"
+#line 56 "bison.y"
     { (yyval.num) = (yyvsp[(1) - (3)].num) / (yyvsp[(3) - (3)].num); ;}
     break;
 
   case 16:
 
 /* Line 1455 of yacc.c  */
-#line 62 "bison.y"
+#line 60 "bison.y"
     { (yyval.frac) = (yyvsp[(1) - (3)].frac) + (yyvsp[(3) - (3)].frac); ;}
     break;
 
   case 17:
 
 /* Line 1455 of yacc.c  */
-#line 63 "bison.y"
+#line 61 "bison.y"
     { (yyval.frac) = (yyvsp[(1) - (3)].frac) - (yyvsp[(3) - (3)].frac); ;}
     break;
 
   case 18:
 
 /* Line 1455 of yacc.c  */
-#line 64 "bison.y"
+#line 62 "bison.y"
     { (yyval.frac) = (yyvsp[(1) - (3)].frac) * (yyvsp[(3) - (3)].frac); ;}
     break;
 
   case 19:
 
 /* Line 1455 of yacc.c  */
-#line 65 "bison.y"
+#line 63 "bison.y"
     { (yyval.frac) = (yyvsp[(1) - (3)].frac) / (yyvsp[(3) - (3)].frac); ;}
     break;
 
   case 20:
 
 /* Line 1455 of yacc.c  */
-#line 66 "bison.y"
+#line 64 "bison.y"
     { (yyval.frac) = (yyvsp[(1) - (3)].num) + (yyvsp[(3) - (3)].frac); ;}
     break;
 
   case 21:
 
 /* Line 1455 of yacc.c  */
-#line 67 "bison.y"
+#line 65 "bison.y"
     { (yyval.frac) = (yyvsp[(1) - (3)].num) - (yyvsp[(3) - (3)].frac); ;}
     break;
 
   case 22:
 
 /* Line 1455 of yacc.c  */
-#line 68 "bison.y"
+#line 66 "bison.y"
     { (yyval.frac) = (yyvsp[(1) - (3)].num) * (yyvsp[(3) - (3)].frac); ;}
     break;
 
   case 23:
 
 /* Line 1455 of yacc.c  */
-#line 69 "bison.y"
+#line 67 "bison.y"
     { (yyval.frac) = (yyvsp[(1) - (3)].num) / (yyvsp[(3) - (3)].frac); ;}
     break;
 
   case 24:
 
 /* Line 1455 of yacc.c  */
-#line 70 "bison.y"
+#line 68 "bison.y"
     { (yyval.frac) = (yyvsp[(1) - (3)].frac) + (yyvsp[(3) - (3)].num); ;}
     break;
 
   case 25:
 
 /* Line 1455 of yacc.c  */
-#line 71 "bison.y"
+#line 69 "bison.y"
     { (yyval.frac) = (yyvsp[(1) - (3)].frac) - (yyvsp[(3) - (3)].num); ;}
     break;
 
   case 26:
 
 /* Line 1455 of yacc.c  */
-#line 72 "bison.y"
+#line 70 "bison.y"
     { (yyval.frac) = (yyvsp[(1) - (3)].frac) * (yyvsp[(3) - (3)].num); ;}
     break;
 
   case 27:
 
 /* Line 1455 of yacc.c  */
-#line 73 "bison.y"
+#line 71 "bison.y"
     { (yyval.frac) = (yyvsp[(1) - (3)].frac) / (yyvsp[(3) - (3)].num); ;}
     break;
 
   case 29:
 
 /* Line 1455 of yacc.c  */
-#line 77 "bison.y"
+#line 75 "bison.y"
     { (yyval.num) = (yyvsp[(1) - (1)].num); ;}
     break;
 
   case 30:
 
 /* Line 1455 of yacc.c  */
-#line 78 "bison.y"
+#line 76 "bison.y"
     {(yyval.num) = (yyvsp[(2) - (3)].num);;}
     break;
 
   case 31:
 
 /* Line 1455 of yacc.c  */
-#line 80 "bison.y"
+#line 78 "bison.y"
     { (yyval.frac) = (yyvsp[(1) - (1)].frac); ;}
     break;
 
   case 32:
 
 /* Line 1455 of yacc.c  */
-#line 81 "bison.y"
+#line 79 "bison.y"
     {(yyval.frac) = (yyvsp[(2) - (3)].frac);;}
     break;
 
   case 33:
 
 /* Line 1455 of yacc.c  */
-#line 83 "bison.y"
+#line 81 "bison.y"
     { (yyval.text) = (yyvsp[(1) - (1)].text); ;}
     break;
 
   case 34:
 
 /* Line 1455 of yacc.c  */
-#line 84 "bison.y"
+#line 82 "bison.y"
     {  
-    char *tmp = malloc(strlen((yyvsp[(1) - (3)].text)) + strlen((yyvsp[(3) - (3)].text)) + 1);
+    char *tmp = malloc(strlen((yyvsp[(1) - (3)].text)) + strlen((yyvsp[(3) - (3)].text)) + 2);
     strcpy(tmp, (yyvsp[(1) - (3)].text));
+    strcat(tmp, " ");
     strcat(tmp, (yyvsp[(3) - (3)].text));
     (yyval.text) = tmp;
   ;}
     break;
 
-  case 35:
-
-/* Line 1455 of yacc.c  */
-#line 90 "bison.y"
-    {
-    char *tmp = malloc(strlen((yyvsp[(1) - (3)].text)) + strlen((yyvsp[(3) - (3)].text)) + 1);
-    strcpy(tmp, (yyvsp[(1) - (3)].text));
-    strcat(tmp, (yyvsp[(3) - (3)].text));
-    free((yyvsp[(1) - (3)].text));
-    (yyval.text) = tmp;
- ;}
-    break;
-
 
 
 /* Line 1455 of yacc.c  */
-#line 1598 "bison.tab.c"
+#line 1583 "bison.tab.c"
       default: break;
     }
   YY_SYMBOL_PRINT ("-> $$ =", yyr1[yyn], &yyval, &yyloc);
@@ -1806,7 +1791,7 @@ yyreturn:
 
 
 /* Line 1675 of yacc.c  */
-#line 98 "bison.y"
+#line 90 "bison.y"
 
 /* User Section */
 int main(void) {

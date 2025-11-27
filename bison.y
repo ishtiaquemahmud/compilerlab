@@ -44,10 +44,8 @@ line:
 |   exp {printf("%d \n",$1);}
 |   exp2 EOL {printf ("%f \n", $1);}
 |   exp2 {printf("%f \n", $1);}
-|   string {printf("%s \n", $1);
-    free($1)}
-|   string EOL {printf ("%s \n", $1);
-    free($1)}
+|   string {printf("%s \n", $1);free($1);}
+|   string EOL {printf ("%s \n", $1);free($1);}
 |   EOL {}
 ;
 
@@ -82,18 +80,12 @@ fact2:
 string:
     NAME                      { $$ = $1; }
 |   NAME PLUS NAME {  
-    char *tmp = malloc(strlen($1) + strlen($3) + 1);
+    char *tmp = malloc(strlen($1) + strlen($3) + 2);
     strcpy(tmp, $1);
+    strcat(tmp, " ");
     strcat(tmp, $3);
     $$ = tmp;
   }
-|   string PLUS NAME  {
-    char *tmp = malloc(strlen($1) + strlen($3) + 1);
-    strcpy(tmp, $1);
-    strcat(tmp, $3);
-    free($1);
-    $$ = tmp;
- }
 ;
 %%
 /* User Section */
